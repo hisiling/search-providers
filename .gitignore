@@ -1,0 +1,13 @@
+# Built skill packages (created via package_skill.py at release time, never tracked)
+*.skill
+
+# Local secrets — settings.local.json holds GH_TOKEN and other workspace env vars
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
